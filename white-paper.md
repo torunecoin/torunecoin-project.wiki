@@ -1,0 +1,1 @@
+[Download WhitePaper](https://torunecoin.com/Torun_whitepaper20181010.pdf)
